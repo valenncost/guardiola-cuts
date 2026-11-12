@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Guardiola Cuts · Barbería en Bahía Blanca</title>
+  <meta name="description" content="Barbería de hombres en Bahía Blanca. Cortes con Alejandro Guardiola, de martes a sábado de 10 a 17 h en Av. Alem y 1ro de Mayo. Sacá tu turno por WhatsApp.">
+  <meta name="theme-color" content="#102032">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Guardiola Cuts">
+  <meta property="og:title" content="Guardiola Cuts · Barbería en Bahía Blanca">
+  <meta property="og:description" content="Cortes de hombre en Av. Alem y 1ro de Mayo. Martes a sábado, 10 a 17 h. Sacá tu turno por WhatsApp.">
+  <meta property="og:image" content="https://guardiolacuts.costanzovalentino09.workers.dev/img/marca/icono-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/png" href="img/marca/icono-180.png">
+  <link rel="apple-touch-icon" href="img/marca/icono-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <script>
+    // Si el usuario no pidió menos movimiento, ocultamos lo que anima GSAP antes de que se pinte.
+    // Si GSAP no llega a cargar en 3 s, se vuelve a mostrar todo igual.
+    (function () {
+      var d = document.documentElement;
+      d.classList.add("js");
+      if (window.matchMedia && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        d.classList.add("anim");
+        setTimeout(function () { if (!window.gsap) d.classList.remove("anim"); }, 3000);
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Íconos (se usan con <svg><use href="#i-..."></svg>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.1a7.4 7.4 0 0 1-3.9-1.2v6.1c0 3.4-2.6 6.1-6.1 6.1A6 6 0 0 1 4.4 15c0-3.6 3.2-6.4 6.9-5.9v3.3c-1.7-.4-3.6.8-3.6 2.6 0 1.5 1.2 2.7 2.8 2.7 1.7 0 2.9-1.2 2.9-3.3V3h3.2z"/></symbol>
+    <symbol id="i-tijera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="7" r="2.8"/><circle cx="6" cy="17" r="2.8"/><path d="M8.3 8.6 20 17.5M8.3 15.4 20 6.5"/></g></symbol>
+    <symbol id="i-sillon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2.5v9.5h9"/><path d="M5.5 2.5h3"/><path d="M7 12l-1 3h12l1-3"/><path d="M16 9h3.5v3"/><path d="M12 15v4"/><path d="M8 21h8"/><path d="M18 15l1.5 3.5h2.5"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-izq" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-der" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></g></symbol>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></symbol>
+    <symbol id="i-pausa" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
+  </svg>
+
+  <a class="saltar" href="#turnos">Ir a sacar turno</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__in">
+      <a class="nav__logo" href="#inicio" aria-label="Guardiola Cuts, inicio" data-anim="logo">
+        <img src="img/marca/logo.webp" alt="Guardiola Cuts" width="820" height="290">
+      </a>
+      <nav class="nav__links" id="menu" aria-label="Secciones">
+        <a href="#cortes">Cortes</a>
+        <a href="#turnos">Turnos</a>
+        <a href="#tarjeta">Tarjeta</a>
+        <a href="#donde">Dónde</a>
+      </nav>
+      <a class="btn btn--oro btn--chico nav__cta" href="#turnos">Sacar turno</a>
+      <button class="nav__burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero__texto">
+        <h1 class="hero__titulo" id="hero-titulo" data-c="textos.hero.titulo"></h1>
+        <p class="hero__bajada" data-anim="hero" data-c="textos.hero.bajada"></p>
+        <p class="chip" data-anim="hero"><span data-c="corte.nombre"></span> <b data-precio></b></p>
+        <div class="hero__botones" data-anim="hero">
+          <a class="btn btn--oro" href="#turnos">Sacar turno</a>
+          <a class="btn btn--linea" href="#cortes">Ver cortes</a>
+        </div>
+      </div>
+      <figure class="arco" data-anim="arco">
+        <div class="arco__marco">
+          <video class="arco__video" data-video="hero" autoplay muted loop playsinline preload="metadata" aria-label="Video de un corte terminado, girando"></video>
+          <button class="video-toggle" type="button" aria-label="Pausar video"><svg aria-hidden="true"><use href="#i-pausa"/></svg></button>
+        </div>
+      </figure>
+    </section>
+
+    <!-- ============ CORTES ============ -->
+    <section class="seccion cortes" id="cortes" aria-labelledby="cortes-titulo">
+      <header class="seccion__cabeza">
+        <h2 id="cortes-titulo" data-c="textos.cortes.titulo"></h2>
+        <p data-c="textos.cortes.bajada"></p>
+      </header>
+      <ul class="galeria" id="galeria"></ul>
+    </section>
+
+    <!-- ============ ANTES Y DESPUÉS (solo aparece si hay fotos en config.js) ============ -->
+    <section class="seccion ad-seccion" id="antes-despues" aria-labelledby="ad-titulo" hidden>
+      <header class="seccion__cabeza">
+        <h2 id="ad-titulo" data-c="textos.antesDespues.titulo"></h2>
+        <p data-c="textos.antesDespues.bajada"></p>
+      </header>
+      <div id="comparador"></div>
+    </section>
+
+    <!-- ============ TURNOS + PRECIO ============ -->
+    <section class="seccion banda turnos" id="turnos" aria-labelledby="turnos-titulo">
+      <header class="seccion__cabeza">
+        <h2 id="turnos-titulo" data-c="textos.turnos.titulo"></h2>
+        <p data-c="textos.turnos.bajada"></p>
+      </header>
+
+      <div class="turnos__grilla">
+        <div class="reserva" id="reserva">
+          <ol class="pasos" aria-label="Pasos para sacar turno">
+            <li><button type="button" class="paso" data-ir="1"><span class="paso__n">1</span><span class="paso__t">Día</span></button></li>
+            <li><button type="button" class="paso" data-ir="2"><span class="paso__n">2</span><span class="paso__t">Horario</span></button></li>
+            <li><button type="button" class="paso" data-ir="3"><span class="paso__n">3</span><span class="paso__t">Tus datos</span></button></li>
+            <li><button type="button" class="paso" data-ir="4"><span class="paso__n">4</span><span class="paso__t">Confirmar</span></button></li>
+          </ol>
+
+          <p class="sr-only" aria-live="polite" id="turnos-aviso"></p>
+
+          <!-- Paso 1 -->
+          <div class="panel" data-paso="1" role="group" aria-labelledby="p1-t">
+            <h3 class="panel__t" id="p1-t" tabindex="-1">Elegí el día</h3>
+            <div class="dias" id="dias"></div>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="panel" data-paso="2" role="group" aria-labelledby="p2-t" hidden>
+            <h3 class="panel__t" id="p2-t" tabindex="-1">Elegí el horario</h3>
+            <p class="panel__sub" id="p2-sub"></p>
+            <div class="horas" id="horas"></div>
+            <div class="panel__pie"><button type="button" class="btn btn--texto" data-volver><svg aria-hidden="true"><use href="#i-izq"/></svg> Cambiar día</button></div>
+          </div>
+
+          <!-- Paso 3 -->
+          <form class="panel" data-paso="3" id="form-datos" aria-labelledby="p3-t" novalidate hidden>
+            <h3 class="panel__t" id="p3-t" tabindex="-1">Tus datos</h3>
+            <div class="campo">
+              <label for="f-nombre">Tu nombre</label>
+              <input id="f-nombre" name="nombre" type="text" autocomplete="given-name" required maxlength="40" aria-describedby="f-nombre-error">
+              <p class="campo__error" id="f-nombre-error" role="alert"></p>
+            </div>
+            <div class="campo">
+              <label for="f-comentario">Comentario <span class="campo__opc">(opcional)</span></label>
+              <textarea id="f-comentario" name="comentario" rows="3" maxlength="200" placeholder="Por ejemplo: quiero un taper"></textarea>
+            </div>
+            <div class="panel__pie">
+              <button type="button" class="btn btn--texto" data-volver><svg aria-hidden="true"><use href="#i-izq"/></svg> Cambiar horario</button>
+              <button type="submit" class="btn btn--oro">Seguir</button>
+            </div>
+          </form>
+
+          <!-- Paso 4 -->
+          <div class="panel" data-paso="4" role="group" aria-labelledby="p4-t" hidden>
+            <h3 class="panel__t" id="p4-t" tabindex="-1">Revisá y confirmá</h3>
+            <dl class="resumen" id="resumen"></dl>
+            <a class="btn btn--oro btn--wa btn--bloque" id="btn-wa" href="#" target="_blank" rel="noopener" data-wa-turno>
+              <svg aria-hidden="true"><use href="#i-wa"/></svg> Pedir turno por WhatsApp
+            </a>
+            <p class="aclaracion" data-c="textos.turnos.aclaracion"></p>
+            <div class="panel__pie"><button type="button" class="btn btn--texto" data-volver><svg aria-hidden="true"><use href="#i-izq"/></svg> Corregir datos</button></div>
+          </div>
+
+          <p class="muestra-aviso" id="muestra-aviso" hidden>Modo muestra: no se le envía nada a Ale, solo ves cómo le llegaría.</p>
+        </div>
+
+        <!-- Precio -->
+        <aside class="precio" aria-labelledby="precio-t">
+          <h3 class="precio__t" id="precio-t"><span data-c="corte.nombre"></span> <span class="precio__guion" aria-hidden="true">—</span> <b data-precio></b></h3>
+          <ul class="precio__lista">
+            <li><svg aria-hidden="true"><use href="#i-reloj"/></svg> <span data-duracion></span></li>
+            <li><svg aria-hidden="true"><use href="#i-tijera"/></svg> <span data-c="corte.aclaracion"></span></li>
+            <li><svg aria-hidden="true"><use href="#i-sillon"/></svg> <span data-c="horarios.texto"></span></li>
+          </ul>
+          <a class="btn btn--linea btn--bloque" href="#turnos" data-a-reserva>Sacar turno</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ TARJETA DE FIDELIDAD ============ -->
+    <section class="seccion tarjeta-seccion" id="tarjeta" aria-labelledby="tarjeta-titulo">
+      <header class="seccion__cabeza">
+        <h2 id="tarjeta-titulo" data-c="textos.tarjeta.titulo"></h2>
+        <p data-c="textos.tarjeta.texto"></p>
+      </header>
+
+      <div class="tarjeta" id="tarjeta-fidelidad" role="img" aria-label="Tarjeta de fidelidad: dos filas de cuatro sellos. Con el cuarto sello, corte con 50% off. Con el octavo, corte gratis.">
+        <img class="tarjeta__logo" src="img/marca/logo.webp" alt="" width="820" height="290" loading="lazy">
+        <div class="tarjeta__fila" data-fila="1"></div>
+        <div class="tarjeta__fila" data-fila="2"></div>
+        <div class="tarjeta__pie">
+          <span><svg aria-hidden="true"><use href="#i-wa"/></svg> <span data-c="negocio.telefonoVisible"></span></span>
+          <span><svg aria-hidden="true"><use href="#i-ig"/></svg> <span data-ig-mayus></span></span>
+        </div>
+      </div>
+      <p class="tarjeta-nota" data-c="textos.tarjeta.pedila"></p>
+    </section>
+
+    <!-- ============ DETRÁS DEL SILLÓN ============ -->
+    <section class="seccion detras" id="detras" aria-labelledby="detras-titulo">
+      <div class="celu">
+        <div class="celu__pantalla">
+          <video data-video="detras" autoplay muted loop playsinline preload="metadata" aria-label="Video en la barbería"></video>
+          <button class="video-toggle" type="button" aria-label="Pausar video"><svg aria-hidden="true"><use href="#i-pausa"/></svg></button>
+        </div>
+      </div>
+      <div class="detras__texto">
+        <h2 id="detras-titulo" data-c="textos.detras.titulo"></h2>
+        <p data-c="textos.detras.texto"></p>
+        <div class="detras__botones">
+          <a class="btn btn--oro" data-href="negocio.tiktok.url" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tt"/></svg> Ver TikTok</a>
+          <a class="btn btn--linea" data-href="negocio.instagram.url" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg> Ver Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DÓNDE ============ -->
+    <section class="seccion donde" id="donde" aria-labelledby="donde-titulo">
+      <div class="donde__texto">
+        <h2 id="donde-titulo" data-c="textos.donde.titulo"></h2>
+        <p class="donde__bajada" data-c="textos.donde.bajada"></p>
+        <dl class="donde__datos">
+          <div><dt><svg aria-hidden="true"><use href="#i-pin"/></svg> Dirección</dt><dd><span data-c="negocio.direccion"></span>, <span data-c="negocio.ciudad"></span></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="#i-reloj"/></svg> Horarios</dt><dd><span data-c="horarios.texto"></span><br><span class="apagado" data-c="horarios.textoCerrado"></span></dd></div>
+          <div><dt><svg aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp</dt><dd><a class="link" data-wa-consulta target="_blank" rel="noopener"><span data-c="negocio.telefonoVisible"></span></a></dd></div>
+        </dl>
+        <a class="btn btn--oro" id="como-llegar" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg> Cómo llegar</a>
+      </div>
+      <div class="mapa">
+        <iframe id="mapa" title="Mapa: Guardiola Cuts en Av. Alem y 1ro de Mayo, Bahía Blanca" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="pie">
+    <div class="pie__in">
+      <img class="pie__logo" src="img/marca/logo.webp" alt="Guardiola Cuts" width="820" height="290" loading="lazy">
+      <div class="pie__col">
+        <p data-c="horarios.texto"></p>
+        <p class="apagado"><span data-c="negocio.direccion"></span>, <span data-c="negocio.ciudad"></span></p>
+      </div>
+      <ul class="pie__redes" aria-label="Redes">
+        <li><a data-href="negocio.instagram.url" target="_blank" rel="noopener" aria-label="Instagram de Guardiola Cuts"><svg aria-hidden="true"><use href="#i-ig"/></svg></a></li>
+        <li><a data-href="negocio.tiktok.url" target="_blank" rel="noopener" aria-label="TikTok de Guardiola Cuts"><svg aria-hidden="true"><use href="#i-tt"/></svg></a></li>
+        <li><a data-wa-consulta target="_blank" rel="noopener" aria-label="WhatsApp de Guardiola Cuts"><svg aria-hidden="true"><use href="#i-wa"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="pie__base">
+      <p>© 2026 <span data-c="negocio.nombre"></span></p>
+      <a class="credito" id="credito" target="_blank" rel="noopener"></a>
+    </div>
+  </footer>
+
+  <!-- Botón flotante: lleva a Turnos (no abre WhatsApp directo) -->
+  <a class="flotante" href="#turnos" aria-label="Sacar turno">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/turnos.js" defer></script>
+  <script src="js/motion.js" defer></script>
+</body>
+</html>
