@@ -9,7 +9,7 @@ HTML, CSS y JS estático, sin build. Los datos del negocio (textos, precios, Wha
 **En vivo:** https://guardiolacuts.vercel.app
 
 ## Cómo se publica
-Vercel, proyecto `guardiolacuts`: se publica solo con cada push a `main`. También hay una copia en Cloudflare (`wrangler.jsonc`), que no es el link que se comparte.
+Vercel, proyecto `guardiolacuts`: se publica solo con cada push a `main`.
 
 `notas/` tiene prompts, capturas y referencias: no se publica (ver `.assetsignore`).
 
